@@ -1,1 +1,0 @@
-Greater Indiana, Ohio, and Kentucky PLN Ginkonet
