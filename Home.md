@@ -4,5 +4,4 @@ Welcome to the GinkoNet-Documentation wiki!  It doesn't say alot yet, but it is 
 [Content Management](https://github.com/ginkonet/GinkoNet-Documentation/tree/main/content_management)
 
 ***
-[Metadata](GinkoNet Metadata Requirements
-Institution specific)
+
