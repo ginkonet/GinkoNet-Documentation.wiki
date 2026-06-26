@@ -5,5 +5,3 @@ Welcome to the GinkoNet-Documentation wiki!  It doesn't say alot yet, but it is 
 
 ***
 [Metadata](content_management/Metadata)
-
- [Required for Packages](content_management/Metadata)
