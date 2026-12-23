@@ -1,0 +1,1 @@
+[requirements](https://github.com/ginkonet/GinkoNet-Documentation/blob/main/content_management/Metadata.md)
