@@ -17,4 +17,4 @@ Content Management
 
 Appendix
 
-<img width="64" height="64" alt="ginkonet-icon_4" src="https://github.com/user-attachments/assets/8d583462-2899-4208-a055-bc8d92289f58" />
+
