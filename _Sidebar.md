@@ -1,2 +1,2 @@
-GinkoNet Documentation Wiki
-About Us
+1. GinkoNet Documentation Wiki
+1. About Us
