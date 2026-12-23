@@ -6,7 +6,7 @@ We've designed this space to provide a comprehensive guide for both those intere
 GinkoNet or “Greater Indiana, Kentucky, and Ohio Network” is a new Private LOCKSS network (PLN) initiative to create accessible, sustainable community-run digital preservation services for institutions across the region.
 
 #### Table of Contents
-[About GinkoNet](https://github.com/ginkonet/GinkoNet-Documentation.wiki.git)
+[About GinkoNet](https://github.com/ginkonet/GinkoNet-Documentation/wiki/About-GinkoNet)
 
 LOCKSS and Preservation with GinkoNet
 
